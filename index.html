@@ -4,7 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090d18">
-  <meta name="description" content="JOEXX is a Brand Growth & Digital Innovation Studio. Think Beyond. Create Better. Grow Further.">
+  <meta name="description" content="JOEXX is a Brand Growth & Digital Innovation Studio combining brand strategy, creative design, websites, digital marketing, video and automation.">
+  <meta property="og:title" content="JOEXX — Brand Growth & Digital Innovation Studio">
+  <meta property="og:description" content="Think Beyond. Create Better. Grow Further.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <title>JOEXX — Think Beyond. Create Better. Grow Further.</title>
   <style>
     :root {
@@ -114,6 +118,31 @@
     .footer-inner small{font-size:.75rem}
     .footer-links{display:flex;gap:20px;font-size:.78rem}
     .footer-links a:hover{color:white}
+    /* Visual refresh: editorial imagery, clearer navigation and stronger mobile usability */
+    .hero{background-image:linear-gradient(90deg,rgba(7,11,22,.97) 0%,rgba(7,11,22,.88) 48%,rgba(7,11,22,.58) 100%),url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2000&q=85");background-size:cover;background-position:center}
+    .site-header{background:linear-gradient(180deg,rgba(7,11,22,.52),transparent)}
+    .nav-links a{transition:color .2s ease}
+    .nav-links a:hover,.nav-links a:focus-visible{color:#a9bbff}
+    .service-card{padding-top:0;overflow:hidden}
+    .service-card:before{content:"";display:block;height:142px;margin:0 -28px 22px;background-size:cover;background-position:center}
+    .service-card:nth-child(1):before{background-image:linear-gradient(90deg,rgba(11,17,35,.12),rgba(11,17,35,.05)),url("https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=80")}
+    .service-card:nth-child(2):before{background-image:url("https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=900&q=80")}
+    .service-card:nth-child(3):before{background-image:url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80")}
+    .service-card:nth-child(4):before{background-image:url("https://images.unsplash.com/photo- digital?auto=format&fit=crop&w=900&q=80")}
+    .service-card:nth-child(4):before{background-image:url("https://images.unsplash.com/photo-1557838923-2985c318be48?auto=format&fit=crop&w=900&q=80")}
+    .service-card:nth-child(5):before{background-image:url("https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=80")}
+    .service-card:nth-child(6):before{background-image:url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80")}
+    .service-icon{margin-top:0}
+    .work-card{isolation:isolate}
+    .work-card:before{content:"";position:absolute;inset:0;z-index:-1;background-size:cover;background-position:center;opacity:.34;transition:transform .5s ease}
+    .work-card:hover:before{transform:scale(1.05)}
+    .work-card:first-child:before{background-image:url("https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=85")}
+    .work-card:last-child:before{background-image:url("https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1000&q=85");opacity:.22}
+    .work-card:first-child:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,rgba(13,21,43,.94),rgba(36,54,103,.62))}
+    .work-card:last-child:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,rgba(238,242,250,.9),rgba(208,219,240,.72))}
+    .btn:focus-visible,.nav a:focus-visible,.menu-btn:focus-visible{outline:3px solid #9bb0ff;outline-offset:4px}
+    .menu-btn{cursor:pointer}
+    @media(max-width:620px){.service-card:before{height:155px}.nav-links{box-shadow:0 20px 55px rgba(0,0,0,.28)}}
     @media(max-width:850px){
       .hero-inner,.intro-grid,.about-grid{grid-template-columns:1fr;gap:35px}
       .hero{padding-top:155px}.hero-art{min-height:330px}
@@ -143,7 +172,7 @@
     <div class="wrap nav">
       <a class="logo" href="#top" aria-label="JOEXX home">JOEXX<span>.</span></a>
       <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-        <a href="#about">About</a><a href="#services">What we do</a><a href="#approach">Our approach</a><a href="#work">Work</a>
+        <a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#approach">Our process</a><a href="#work">Portfolio</a><a href="#contact">Contact</a>
       </nav>
       <a class="nav-cta" href="#contact">Start a project <span>↗</span></a>
       <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
@@ -236,7 +265,7 @@
           <div class="work-card"><div class="eyebrow">JOEXX / THE WORKSPACE</div><div><h3>A home for the work that moves brands forward.</h3><p>Portfolio and case-study area — ready for real projects.</p></div></div>
           <div class="work-card"><div class="eyebrow">NEXT CHAPTER</div><div><h3>Your next project could live here.</h3><p>Let's create something worth showcasing.</p></div></div>
         </div>
-        <div class="work-note">Note: These are layout placeholders, not client projects or published case studies.</div>
+        <div class="work-note">Portfolio preview: these are studio presentation panels, not claimed client projects. Real case studies will be added as work is completed and approved for publication.</div>
       </div>
     </section>
 
