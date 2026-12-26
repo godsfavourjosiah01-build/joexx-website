@@ -85,10 +85,18 @@
     .approach .section-head .eyebrow{color:#9bb0ff}
     .approach .section-head p{color:#aab4c7}
     .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;position:relative;z-index:1}
-    .step{padding:25px 22px;border-top:1px solid rgba(255,255,255,.25);background:linear-gradient(180deg,rgba(255,255,255,.055),transparent);min-height:205px}
-    .step b{color:#9bb0ff;font-size:.76rem;letter-spacing:.12em}
-    .step h3{margin:28px 0 8px;font-size:1.2rem}
-    .step p{margin:0;color:#aab4c7;font-size:.86rem}
+    .step{padding:25px 22px;border:1px solid rgba(255,255,255,.16);border-radius:18px;position:relative;isolation:isolate;overflow:hidden;background:#111a30;min-height:245px;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 16px 38px rgba(0,0,0,.16);transition:transform .3s ease,border-color .3s ease}
+    .step:hover{transform:translateY(-5px);border-color:rgba(164,184,255,.55)}
+    .step video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.58;filter:saturate(.82)}
+    .step:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,13,27,.22) 0%,rgba(8,13,27,.48) 38%,rgba(8,13,27,.94) 100%),linear-gradient(125deg,rgba(79,111,218,.26),transparent 62%)}
+    .step:nth-child(2):before{background:linear-gradient(180deg,rgba(8,13,27,.18),rgba(8,13,27,.9)),linear-gradient(125deg,rgba(40,151,190,.3),transparent 65%)}
+    .step:nth-child(3):before{background:linear-gradient(180deg,rgba(8,13,27,.2),rgba(8,13,27,.91)),linear-gradient(125deg,rgba(130,83,210,.32),transparent 65%)}
+    .step:nth-child(4):before{background:linear-gradient(180deg,rgba(8,13,27,.18),rgba(8,13,27,.92)),linear-gradient(125deg,rgba(35,169,144,.28),transparent 65%)}
+    .step>*{position:relative;z-index:1}
+    .step b{color:#b8c7ff;font-size:.76rem;letter-spacing:.12em}
+    .step h3{margin:25px 0 8px;font-size:1.2rem}
+    .step p{margin:0;color:#d0d7e7;font-size:.86rem;max-width:260px}
+    @media(prefers-reduced-motion:reduce){.step{transition:none}.step:hover{transform:none}.step video{display:none}}
     .work{background:#f4f6fa}
     .work-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
     .work-card{border-radius:var(--radius);min-height:270px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative}
@@ -263,10 +271,10 @@
           <p>Our approach connects the big picture to the details that make things happen.</p>
         </div>
         <div class="steps">
-          <article class="step"><b>01 / DISCOVER</b><h3>Understand</h3><p>We get to the heart of the business, its audience, goals and challenges.</p></article>
-          <article class="step"><b>02 / DEFINE</b><h3>Find direction</h3><p>We shape a clear strategy and identify the right opportunities to pursue.</p></article>
-          <article class="step"><b>03 / CREATE</b><h3>Make it real</h3><p>We turn the direction into thoughtful creative and practical digital solutions.</p></article>
-          <article class="step"><b>04 / IMPROVE</b><h3>Move forward</h3><p>We learn, refine and build on what works as the business evolves.</p></article>
+          <article class="step"><video autoplay muted loop playsinline preload="metadata" aria-hidden="true" poster="https://images.pexels.com/videos/38810834/free-video-38810834.jpg"><source src="https://videos.pexels.com/video-files/38810834/38810834-hd_1920_1080_30fps.mp4" type="video/mp4"></video><b>01 / DISCOVER</b><h3>Understand</h3><p>We get to the heart of the business, its audience, goals and challenges.</p></article>
+          <article class="step"><video autoplay muted loop playsinline preload="metadata" aria-hidden="true" poster="https://images.pexels.com/videos/3129977/free-video-3129977.jpg"><source src="https://videos.pexels.com/video-files/3129977/3129977-hd_2560_1440_30fps.mp4" type="video/mp4"></video><b>02 / DEFINE</b><h3>Find direction</h3><p>We shape a clear strategy and identify the right opportunities to pursue.</p></article>
+          <article class="step"><video autoplay muted loop playsinline preload="metadata" aria-hidden="true" poster="https://images.pexels.com/videos/4941469/free-video-4941469.jpg"><source src="https://videos.pexels.com/video-files/4941469/4941469-hd_1920_1080_50fps.mp4" type="video/mp4"></video><b>03 / CREATE</b><h3>Make it real</h3><p>We turn the direction into thoughtful creative and practical digital solutions.</p></article>
+          <article class="step"><video autoplay muted loop playsinline preload="metadata" aria-hidden="true" poster="https://images.pexels.com/videos/36244496/free-video-36244496.jpg"><source src="https://videos.pexels.com/video-files/36244496/36244496-hd_1920_1080_30fps.mp4" type="video/mp4"></video><b>04 / IMPROVE</b><h3>Move forward</h3><p>We learn, refine and build on what works as the business evolves.</p></article>
         </div>
       </div>
     </section>
